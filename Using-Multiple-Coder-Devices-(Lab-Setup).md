@@ -26,7 +26,11 @@ To give each device a unique config network, you can prepare your SD Card with a
 Here's how to set your Coder's config network:
 
  Put the Coder SD card in your Laptop or PC.  
- Copy **coder_settings/reset_files/wpa_supplicant.txt** to **coder_settings/wpa_supplicant.txt**  
+
+ Copy **coder_settings/reset_files/wpa_supplicant.txt** to **coder_settings/wpa_supplicant.txt**
+
+![duplicate wpa_supplicant.txt](http://googlecreativelab.github.io/coder/assets/wiki/screen_wpa_copy.png)
+
  Edit the new **coder_settings/wpa_supplicant.txt** in your text editor.  
 
 Look for the following section:
@@ -52,7 +56,9 @@ And change the ssid to reflect the device's unique hostname:
           id_str="staticadhoc"
       }
 
- Save your changes and boot Coder with the new SD Card. It will incorporate these settings into its wireless configuration, and when it can't find a network it will create the ad hoc network you specified, in this example, the Coder device will create a network called _Coder01Config_.  
+![edit wpa_supplicant.txt](http://googlecreativelab.github.io/coder/assets/wiki/screen_wpa_edit.png)
+
+Save your changes and boot Coder with the new SD Card. It will incorporate these settings into its wireless configuration, and when it can't find a network it will create the ad hoc network you specified, in this example, the Coder device will create a network called _Coder01Config_.  
 
 ### Label your Coder devices and SD Cards
 
