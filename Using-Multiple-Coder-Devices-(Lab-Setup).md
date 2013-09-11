@@ -16,7 +16,14 @@ Once you've saved your changes, boot Coder with the updated SD Card. It will ann
 ### Give each device an identifiable Coder name
 In Coder's settings, the default Coder name is _Coder_. This name will appear on the sign in screen and is helpful for identifying the Coder device you are connected to. With multiple devices, you will probably want to change this to reflect the hostname.
 
-Log in to each device, click the gear icon, and then set the Coder name for each device. Ie. _Coder01_, _Coder02_, _Coder03_, and so on. With this change, when you connect to http://coder01.local/, you'll see "Coder01" at the top of your screen.
+Log in to each device, click the gear icon, and then set the Coder name for each device. Ie. _Coder01_, _Coder02_, _Coder03_, and so on. 
+
+![changing coder name](http://googlecreativelab.github.io/coder/assets/wiki/screen_coder_name.png)
+
+With this change, when you connect to http://coder01.local/, you'll see "Coder01" at the top of your screen.
+
+![custom coder login](http://googlecreativelab.github.io/coder/assets/wiki/screen_coder_customname.png)
+
 
 ### Give each device a unique wireless config network _(optional)_
 If you are configuring your devices with a wireless connection, you'll want to make sure they each have a unique config network. By default, they will all try to make a _CoderConfig_ network during setup, and they will conflict with each other.
