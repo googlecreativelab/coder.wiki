@@ -50,5 +50,5 @@ And change the ssid to reflect the device's unique hostname:
 
 ### Label your Coder devices and SD Cards
 
-Make sure to write the hostname on each Coder's SD Card. That way you'll know which is which, and you'll know which url to connect to when the device is booted.
+Make sure to write the hostname on each Coder's SD Card. That way you'll know which is which, and you'll know which url to connect to when the device is booted. :)
 
