@@ -3,7 +3,13 @@ _A new Coder device will announce itself at the http://coder.local/ URL, with wi
 ### Give each device a unique hostname
 Instead of _coder.local_, each device will need a unique host name. In a lab, you might want this to be _coder01.local_, _coder02.local_, _coder03.local_, and so on.
 
-The hostname for a Coder device is read at boot time from **coder_settings/hostname.txt** on the SD Card boot partition. This file can be edited from a laptop or PC using a standard text editor. By default, it contains the word _coder_. Change this to _coder01_ for the first device, _coder02_ for the second device, and so on to give each device a unique host name.
+The hostname for a Coder device is read at boot time from **coder_settings/hostname.txt** on the SD Card boot partition. 
+
+![hostname.txt](http://googlecreativelab.github.io/coder/assets/wiki/screen_sd_hostname.png)
+
+This file can be edited from a laptop or PC using a standard text editor. By default, it contains the word _coder_. Change this to _coder01_ for the first device, _coder02_ for the second device, and so on to give each device a unique host name.
+
+![editing hostname.txt](http://googlecreativelab.github.io/coder/assets/wiki/screen_sd_hostname_edit.png)
 
 Once you've saved your changes, boot Coder with the updated SD Card. It will announce its mDNS url at _http://[hostname].local_.
 
@@ -51,4 +57,3 @@ And change the ssid to reflect the device's unique hostname:
 ### Label your Coder devices and SD Cards
 
 Make sure to write the hostname on each Coder's SD Card. That way you'll know which is which, and you'll know which url to connect to when the device is booted. :)
-
