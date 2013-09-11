@@ -48,3 +48,7 @@ And change the ssid to reflect the device's unique hostname:
 
  Save your changes and boot Coder with the new SD Card. It will incorporate these settings into its wireless configuration, and when it can't find a network it will create the ad hoc network you specified, in this example, the Coder device will create a network called _Coder01Config_.  
 
+### Label your Coder devices and SD Cards
+
+Make sure to write the hostname on each Coder's SD Card. That way you'll know which is which, and you'll know which url to connect to when the device is booted.
+
