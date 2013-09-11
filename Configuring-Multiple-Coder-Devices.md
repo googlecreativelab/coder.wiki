@@ -15,4 +15,36 @@ Log in to each device, click the gear icon, and then set the Coder name for each
 ## 3. Give each device a unique wireless config network _(optional)_
 If you are configuring your devices with a wireless connection, you'll want to make sure they each have a unique config network. By default, they will all try to make a _CoderConfig_ network during setup, and they will conflict with each other.
 
-To give each device a unique config network, you can prepare your SD Card with a special file that will preset its wireless settings.
+To give each device a unique config network, you can prepare your SD Card with a special file that will preset its wireless settings. This _wpa_supplicant.txt_ file describes the devices wireless settings, including the fallback network used for configuration. Configured correctly, this file will be loaded by Coder at boot, incorporated into its system settings, and then removed from the boot device to prevent continual reconfiguration on reboot.
+
+Here's how to set your Coder's config network:
+
+ Put the Coder SD card in your Laptop or PC.  
+ Copy **coder_settings/reset_files/wpa_supplicant.txt** to **coder_settings/wpa_supplicant.txt**  
+ Edit the new **coder_settings/wpa_supplicant.txt** in your text editor.  
+
+Look for the following section:
+
+      #####
+      # This creates a device adhoc network if no connection is found.
+      # Change ssid to something else to make Coder boot on another
+      # Ad-hoc network if it can't find a WiFi connection.
+      #####
+      network={
+          ssid="CoderConfig"
+          mode=1
+          key_mgmt=NONE
+          id_str="staticadhoc"
+      }
+
+And change the ssid to reflect the device's unique hostname:
+
+      network={
+          ssid="Coder01Config"
+          mode=1
+          key_mgmt=NONE
+          id_str="staticadhoc"
+      }
+
+ Save your changes and boot Coder with the new SD Card. It will incorporate these settings into its wireless configuration, and when it can't find a network it will create the ad hoc network you specified, in this example, the Coder device will create a network called _Coder01Config_.  
+
