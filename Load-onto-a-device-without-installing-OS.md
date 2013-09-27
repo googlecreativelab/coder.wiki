@@ -27,4 +27,4 @@ And wait. The server should be running at [https://127.0.0.1:8081](https://127.0
 
 _You may have warnings about security in your browser, ignore these messages- it is down to a fake certificate._
 ## Information via:
-[This tutorial.](pi.gadgetoid.com/article/running-google-coder-on-your-existing-raspberry-pi-or-desktop-pc)
+[This tutorial.](http://pi.gadgetoid.com/article/running-google-coder-on-your-existing-raspberry-pi-or-desktop-pc)
