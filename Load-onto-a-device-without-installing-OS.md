@@ -6,6 +6,8 @@ Set your working directory to the coder node app root: `cd coder-base`
 
 Install node modules required for coder: `npm install`
 
+_Coder has no dependency on `redis` or any other non-standard tools besides `node`. node is easy to install with Installer packages for Mac and Windows available from their [downloads page](http://nodejs.org/download/). Simply install node and follow the steps on this page and you can run Coder on any system._
+
 ## Config
 Replace the first group of lines with:
 
