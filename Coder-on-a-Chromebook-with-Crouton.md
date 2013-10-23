@@ -36,6 +36,7 @@ Details are [here](https://github.com/dnschneid/crouton), but here's the quick v
 3. As the coder user, clone the Coder files from git into the coder-dist folder within your home directory:
 
     `cd ~/`
+
     `git clone https://github.com/googlecreativelab/coder.git coder-dist`
 
 4. Install Coder's required node packages:
@@ -46,6 +47,7 @@ Details are [here](https://github.com/dnschneid/crouton), but here's the quick v
 5. Install all the core coder apps into the coder application directory:
 
     `cd ~/coder-dist/coder-apps/`
+
     `./install_common.sh ../coder-base/`
 
     You will see some errors here about not being able to stat a media directory. You can ignore that.
@@ -58,6 +60,7 @@ There's a pre-made config file and a special server for running Coder on localho
 1. Replace the default config with the localhost version:
 
     `cd ~/coder-dist/coder-base/`
+
     `cp config.js.localhost config.js`
 
 2. Launch the coder localhost daemon.
@@ -78,4 +81,5 @@ The Coder server won't start up automatically. You'll have to launch it from the
 3. Finally, launch the server:
     
     `cd ~/coder-dist/coder-base/`
+
     `node localserver.js`
