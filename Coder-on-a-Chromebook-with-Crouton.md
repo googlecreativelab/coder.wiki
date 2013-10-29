@@ -30,7 +30,7 @@ Details are [here](https://github.com/dnschneid/crouton), but here's the quick v
 
 2. Install node.js, npm, git, and some other dev essentials.
 
-    `sudo apt-get install nodejs npm git build-essential g++ zip nano vim`
+    `sudo apt-get install nodejs npm git build-essential redis-server g++ zip nano vim`
 
      This is also a good time to your favorite editor like nano or vim. ;)
 3. As the coder user, clone the Coder files from git into the coder-dist folder within your home directory:
