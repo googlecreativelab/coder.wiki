@@ -9,6 +9,7 @@ You need an apple id and password.
 1. Download the "Command Line Tools" package
 2. Run the .dmg you downloaded and follow the instructions.
 3. Open Terminal and run the following:
+
       `sudo xcode-select -switch /usr/bin`
 
 ### Install Node.js
@@ -42,18 +43,18 @@ If you want to have simple database support, you'll also want to install Redis. 
 
 1. Get the latest version from git
 
-      cd ~/
-      git clone https://github.com/googlecreativelab/coder.git coder-dist
+      `cd ~/`
+      `git clone https://github.com/googlecreativelab/coder.git coder-dist`
 
 2. Install Coder's required node packages:
 
-      cd ~/coder-dist/coder-base/
-      npm install
+      `cd ~/coder-dist/coder-base/`
+      `npm install`
 
 3. Install all the core coder apps into the coder application directory:
 
-      cd ~/coder-dist/coder-apps/
-      ./install_common.sh ../coder-base/
+      `cd ~/coder-dist/coder-apps/`
+      `./install_common.sh ../coder-base/`
 
   You will see some errors here about not being able to stat a media directory. You can ignore that.
 
@@ -64,12 +65,12 @@ There's a pre-made config file and a special server for running Coder on localho
 
 1. Replace the default config with the localhost version:
 
-      cd ~/coder-dist/coder-base/
-      cp config.js.localhost config.js
+      `cd ~/coder-dist/coder-base/`
+      `cp config.js.localhost config.js`
 
 2. Launch the coder localhost daemon.
     
-      node localserver.js
+      `node localserver.js`
 
 3. Test it! Make a new tab and go to http://localhost:8080
 
