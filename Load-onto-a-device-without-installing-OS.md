@@ -11,12 +11,12 @@ _Coder has no dependency on `redis` or any other non-standard tools besides `nod
 ## Config
 Replace the first group of lines with:
 
-`exports.listenIP = '127.0.0.1';`
-`exports.listenPort = '8081';`
-`exports.httpListenPort = '8080';`
-`exports.cacheApps = true;`
-`exports.httpVisiblePort = '8080';`
-`exports.httpsVisiblePort = '8081';`
+      exports.listenIP = '127.0.0.1';
+      exports.listenPort = '8081';
+      exports.httpListenPort = '8080';
+      exports.cacheApps = true;
+      exports.httpVisiblePort = '8080';
+      exports.httpsVisiblePort = '8081';
 
 _On Mac OS X no changes are needed in `config.js`. Possibly this also is true for other OSes._
 
