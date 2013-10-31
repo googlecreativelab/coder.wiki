@@ -10,7 +10,7 @@ You need an apple id and password.
 2. Run the .dmg you downloaded and follow the instructions.
 3. Open Terminal and run the following:
 
-      `sudo xcode-select -switch /usr/bin`
+      sudo xcode-select -switch /usr/bin
 
 ### Install Node.js
 Coder runs on Node.js. So we'll need to install that first.
@@ -35,9 +35,7 @@ You'll use git to download and fetch updates to the Coder source code.
 If you want to have simple database support, you'll also want to install Redis. This is the same key-value database that is installed by default on the Coder image for Raspberry Pi.
 
       brew install redis
-
       ln -sfv /usr/local/opt/redis/*.plist ~/Library/LaunchAgents/
-
       launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist
 
 
