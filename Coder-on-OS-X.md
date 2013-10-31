@@ -89,6 +89,5 @@ The Coder server won't start up automatically. You'll have to launch it from the
 
 In Terminal:
 
-    `cd ~/coder-dist/coder-base/`
-
-    `node localserver.js`
+    cd ~/coder-dist/coder-base/
+    node localserver.js
