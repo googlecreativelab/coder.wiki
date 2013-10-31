@@ -9,6 +9,7 @@ You need an apple id and password.
 1. Download the "Command Line Tools" package
 2. Run the .dmg you downloaded and follow the instructions.
 3. Open Terminal and run the following:
+
       `sudo xcode-select -switch /usr/bin`
 
 ### Install Node.js
