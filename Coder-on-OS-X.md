@@ -35,7 +35,9 @@ You'll use git to download and fetch updates to the Coder source code.
 If you want to have simple database support, you'll also want to install Redis. This is the same key-value database that is installed by default on the Coder image for Raspberry Pi.
 
       brew install redis
+
       ln -sfv /usr/local/opt/redis/*.plist ~/Library/LaunchAgents/
+
       launchctl load ~/Library/LaunchAgents/homebrew.mxcl.redis.plist
 
 
@@ -44,11 +46,13 @@ If you want to have simple database support, you'll also want to install Redis. 
 1. Get the latest version from git
 
     `cd ~/`
+
     `git clone https://github.com/googlecreativelab/coder.git coder-dist`
 
 2. Install Coder's required node packages:
 
     `cd ~/coder-dist/coder-base/`
+
     `npm install`
 
 3. Install all the core coder apps into the coder application directory:
