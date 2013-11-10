@@ -28,7 +28,7 @@ If you are on Linux run this command. You must have `cd`'d into the coder-base d
 ## On Mac OS X?
 Probably you don't want Coder to try to set a system password for the `pi` account. In fact, it may best if coder didn't perform any actions using `sudo` so we change this instance to something innocuous. (Maybe the coder source can be changed to specify the `sudo` tool in config.js.)
 
-In `coder-base/apps/auth/app.js b/coder-base/apps/auth/app.js`, change line 355 and line 440 from 
+In `coder-apps/common/auth/app/app.js` and `coder-apps/pi/auth/app/app.js`, change line 355 and line 440 from 
 
 `var setpass = spawn( '/usr/bin/sudo', [setpipass] );`
 
