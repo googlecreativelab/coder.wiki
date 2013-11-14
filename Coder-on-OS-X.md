@@ -1,6 +1,11 @@
 **Caution:** This is untested and unsupported, but if you don't have a Raspberry Pi and want to get Coder up and running on your Mac, here's a way.
 
 ### Developer tools for OS X
+
+**Mavericks Users**
+You'll also need to install the full XCode.
+
+**All users**
 If you don't have xcode installed already, you'll need to grab Apple's developer tools from
 https://developer.apple.com/downloads/
 
