@@ -2,11 +2,11 @@
 
 ### Developer tools for OS X
 
-**Mavericks Users**
+**Mavericks users:**
 You'll also need to install the full XCode.
 
-**All users**
-If you don't have xcode installed already, you'll need to grab Apple's developer tools from
+**All users:**
+Install the XCode command line tools. Grab Apple's developer tools from
 https://developer.apple.com/downloads/
 
 You need an apple id and password.
