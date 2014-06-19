@@ -29,7 +29,7 @@ We'll use homebrew to install a few packages. Details at http://brew.sh
 
 To install the brew binary, just paste this into Terminal:
 
-      ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
+      ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 
 ### Install git
 You'll use git to download and fetch updates to the Coder source code.
