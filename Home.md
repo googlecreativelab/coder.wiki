@@ -12,7 +12,7 @@ For basic Coder use on Raspberry Pi, please refer to the documentation at http:/
 * [Coder on OS X](https://github.com/googlecreativelab/coder/wiki/Coder-on-OS-X)
 * [Coder on a Chromebook with Crouton](https://github.com/googlecreativelab/coder/wiki/Coder-on-a-Chromebook-with-Crouton)
 
-### Using Coder on Raspberry Pi 3
+### Using Coder on Raspberry Pi 3 (Temporarily Broken)
 The stock installer does not work because it contains old OS and will not boot up. The best option is to install Raspbian OS, login to pi and then follow the following steps:
 
     wget https://raw.githubusercontent.com/googlecreativelab/coder/master/installer/stock_raspbian/coder_bootstrap_install.sh
